@@ -4,28 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#202321">
-  <meta name="description" content="Yashleen — a personal page featuring a live time counter counting from 12 November 2022.">
+  <meta name="description" content="Yashleen">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Yashleen">
-  <meta name="keywords" content="Yashleen, Yashleen personal page, Yashleen website">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yashleen | Since That Day">
-  <meta property="og:description" content="A personal page for Yashleen, featuring a live counter counting from 12 November 2022.">
+  <meta property="og:title" content="Yashleen">
+  <meta property="og:description" content="">
   <meta property="og:site_name" content="Yashleen">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Yashleen | Since That Day">
-  <meta name="twitter:description" content="A personal page for Yashleen, featuring a live counter counting from 12 November 2022.">
-  <title>Yashleen | Since That Day</title>
+  <meta name="twitter:title" content="Yashleen">
+  <meta name="twitter:description" content="Yashleen">
+  <title>Yashleen</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Yashleen | Since That Day",
-    "description": "A personal page for Yashleen, featuring a live time counter counting from 12 November 2022.",
-    "about": {
-      "@type": "Thing",
-      "name": "Yashleen"
-    },
+    "@type": "WebSite",
+    "name": "Yashleen",
+    "description": "Yashleen",
     "inLanguage": "en"
   }
   </script>
@@ -486,12 +481,12 @@
 <body>
   <main>
     <header class="site-header">
-      <img class="site-logo" src="./logo.png" alt="Yashleen logo" onerror="this.style.display='none'">
+      <img class="site-logo" src="./logo.png" alt="since forever" onerror="this.style.display='none'">
     </header>
 
-    <section class="content" aria-label="Time since we met">
+    <section class="content" aria-label="">
       <div class="counter-section">
-        <div class="counter" aria-label="Time since 12 November 2022">
+        <div class="counter" aria-label="12 November 2022">
           <div class="unit"><span class="number" id="years">0</span><span class="label">Years</span></div>
           <div class="unit"><span class="number" id="months">0</span><span class="label">Months</span></div>
           <div class="unit"><span class="number" id="days">0</span><span class="label">Days</span></div>
@@ -504,7 +499,6 @@
   </main>
 
   <script>
-    // The exact meeting time was not specified, so the counter starts at midnight.
     const start = new Date(2022, 10, 12, 0, 0, 0);
     const byId = id => document.getElementById(id);
 
